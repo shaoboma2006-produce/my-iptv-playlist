@@ -3,10 +3,16 @@
 # ===== FRANCE =====
 
 #EXTINF:-1 tvg-name="TF1" group-title="News",TF1
-https://tf1-hls-live-ssl.tf1.fr/tf1/1/hls/live_2328.m3u8
+http:||944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535430.ts
 
-#EXTINF:-1 tvg-name="TF1 Series Films" group-title="News",TF1 Series Films
-https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTY2MzM3Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9oZDEvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiYmJhZjg4MTNmMWJjZDI4YiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTgiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjQxIiwic291cmNlcyI6WzEwMF19.sdddktDy8GEuJz9aSvglnT0WrbV0LM_KQFbjXYPWlNzLTNH7kSN_KknRB_CBM7OZmSOPHqWe6lQGu6kh4nKGtA==/live/eds/hd1/browser-HLS8/hd1.m3u8
+#EXTINF:-1 tvg-name="TF1 4K UHD" group-title="News",TF1 4K UHD
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535431.ts
+
+#EXTINF:-1 tvg-name="ARTE" group-title="News",ARTE
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535469.ts
+
+#EXTINF:-1 tvg-name="TF1 Séries Films" group-title="News",TF1 Séries Films
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535429.ts
 
 #EXTINF:-1 tvg-name="BFMTV" group-title="News",BFMTV
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535468.ts
@@ -23,6 +29,12 @@ https://tmp1-cdn-edge-live06.pfd.sfr.net/bfm-ncdn-live-pal1.pfd.sfr.net/sid=eyJh
 #EXTINF:-1 tvg-name="BFM Marseille" group-title="News",BFM Lyon
 https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 
+#EXTINF:-1 tvg-name="RMC Découverte" group-title="News",RMC Découverte
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535434.ts
+
+#EXTINF:-1 tvg-name="W9" group-title="News",W9
+http://944.oilksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/535424.ts
+
 #EXTINF:-1 tvg-name="France 2 HD" group-title="News",France 2 HD
 https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTY2ODM3Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9mcmFuY2UyaGQvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiMjA4NTBjNDZlY2IxMTk3OSIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTgiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjQxIiwic291cmNlcyI6WzEwMF19.zkIKR0R5GBIVA5Soxg7gZZNLR4M1iAdtCD_k5EFgKqfBG2nPCdGs1Hh5pXrr2PKJXFCt_ci-OalQSopMOp6-cQ==/live/eds/france2hd/browser-HLS8/france2hd.m3u8
 
@@ -33,7 +45,7 @@ http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535447.ts
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535446.ts
 
 #EXTINF:-1 tvg-name="France 5 HD" group-title="News",France 5 HD
-https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg0OTAxIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9mcmFuY2U1aGQvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiOTJkNGJmOTA0N2Q0MDFjYyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTkiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjUzIiwic291cmNlcyI6WzQ4XX0=.I-v5nqH1l2tt49ROKvBdu8hoACL1_IOXJWTfsShrZ768bzmha9XAAIEaY1fMEkoMsbzZE5h83VE3kDsOTj9sRw==/live/eds/france5hd/browser-HLS8/france5hd.m3u8
+http://944.oilksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/535424.ts
 
 #EXTINF:-1 tvg-name="TV5 Monde Asie" group-title="News",TV5 Monde Asie
 https://liveh12.vtvprime.vn/hls/TV5/03.m3u8
@@ -48,7 +60,13 @@ https://a-cdn.klowdtv.com/live2/france24_720p/chunks.m3u8
 https://figarotv-live.freecaster.com/live/freecaster/figarotv.m3u8
 
 #EXTINF:-1 tvg-name="CANAL+" group-title="News",CANAL+
-https://cache1a.netplus.ch:443/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg1NjgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9jYW5hbHBsdXNjbGFpci9icm93c2VyLUhMUzgvIiwic2Vzc2lvbl9jZG5faWQiOiJhMjA3ZmE3MjI2MDE4MWUyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xMC4wLjIyOS4xOCIsInNlc3Npb25fdGltZW91dCI6MCwiYXVkIjoiNTMiLCJzb3VyY2VzIjpbMTAwXX0=.ZwW0KTCzSwvUcXNQaN_jeFTPOUmsSZNcK1lBt0WMlCsWaAvj-IQtWIpHTyzsRiOLGxtzcgblxwVQalG7yg7Sjw==/live/eds/canalplusclair/browser-HLS8/canalplusclair.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535464.ts
+
+#EXTINF:-1 tvg-name="CANAL+ Box Office" group-title="News",CANAL+ Box Office
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535464.ts
+
+#EXTINF:-1 tvg-name="OCS Max" group-title="News",OCS Max
+http:|/944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535436.ts
 
 #EXTINF:-1 tvg-name="DBM" group-title="News",DBM
 https://cache1a.netplus.ch:443/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg1NjgyIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9jYW5hbHBsdXNjbGFpci9icm93c2VyLUhMUzgvIiwic2Vzc2lvbl9jZG5faWQiOiJhMjA3ZmE3MjI2MDE4MWUyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xMC4wLjIyOS4xOCIsInNlc3Npb25fdGltZW91dCI6MCwiYXVkIjoiNTMiLCJzb3VyY2VzIjpbMTAwXX0=.ZwW0KTCzSwvUcXNQaN_jeFTPOUmsSZNcK1lBt0WMlCsWaAvj-IQtWIpHTyzsRiOLGxtzcgblxwVQalG7yg7Sjw==/live/eds/canalplusclair/browser-HLS8/canalplusclair.m3u8
@@ -57,7 +75,7 @@ https://cache1a.netplus.ch:443/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAi
 https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 
 #EXTINF:-1 tvg-name="LCI Direct HD" group-title="News",LCI Direct HD
-https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg2NTA3Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9sY2kvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiNTJlY2JlZGNiM2U3OWI4MiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTkiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjUzIiwic291cmNlcyI6WzQ4XX0=.yRvII8Kv8YyRPDM6Fla8HT8n2kOXQyCdUiD2tYDlCh3h7msB81am9Oab1mZrGA-4YLivYT8slFaAjRDLD1ppmQ==/live/eds/lci/browser-HLS8/lci.m3u8
+http:|/944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535442.ts
 
 #EXTINF:-1 tvg-name="C Star" group-title="News",C Star
 https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMxODk5Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9kMTcvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiYTJiYWVmZThjYWRhMGZlNyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTgiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjUzIiwic291cmNlcyI6WzEwMF19.EZUmw9fWKDWq6DDJoZvmtaLK_DJQZ0bw37046P9xrVOdsmzIFJtrGvHEE6DxeJTOYYNJovUdEJAXF0G5qyJdeA==/live/eds/d17/browser-HLS8/d17.m3u8
