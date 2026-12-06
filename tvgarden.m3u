@@ -3,7 +3,7 @@
 # ===== FRANCE =====
 
 #EXTINF:-1 tvg-name="TF1" group-title="News",TF1
-http:||944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535430.ts
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535430.ts
 
 #EXTINF:-1 tvg-name="TF1 4K UHD" group-title="News",TF1 4K UHD
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535431.ts
@@ -53,11 +53,17 @@ https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-
 #EXTINF:-1 tvg-name="RMC Découverte" group-title="News",RMC Découverte
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535434.ts
 
+#EXTINF:-1 tvg-name="RMC Story" group-title="News",RMC Story
+http:|/944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535433.ts
+
+#EXTINF:-1 tvg-name="OCS Geants" group-title="News",OCS Geants
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535437.ts
+
 #EXTINF:-1 tvg-name="W9" group-title="News",W9
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535424.ts
 
 #EXTINF:-1 tvg-name="TV Breizh" group-title="News",TV Breizh
-URL: http:||944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535426.ts
+http:||944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535426.ts
 
 #EXTINF:-1 tvg-name="France 2 HD" group-title="News",France 2 HD
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
@@ -101,6 +107,9 @@ https://a-cdn.klowdtv.com/live2/france24_720p/chunks.m3u8
 #EXTINF:-1 tvg-name="CANAL+" group-title="News",CANAL+
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535464.ts
 
+#EXTINF:-1 tvg-name="CANAL+" group-title="News",4K: Canal+
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/26393.ts
+
 #EXTINF:-1 tvg-name="CANAL+ Box Office" group-title="News",CANAL+ Box Office
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535467.ts
 
@@ -137,20 +146,20 @@ https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIx
 #EXTINF:-1 tvg-name="20 TV" group-title="News",20 TV
 https://live-20minutestv.digiteka.com/1961167769/tracks-v3a1/mono.ts.m3u8
 
+#EXTINF:-1 tvg-name="Toute l'Histoire" group-title="News",Toute l'Histoire
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-name="100% DOCS CRIME" group-title="News",100% DOCS CRIME
 https://amg02162-newenconnect-amg02162c2-rakuten-us-1981.playouts.now.amagi.tv/playlist/amg02162-newenconnect-100pour100docs-rakutenus/playlist.m3u8
-
-#EXTINF:-1 tvg-name="TREK HD" group-title="News",TREK HD
-https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMxMDYxIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9lc2NhbGVzL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjczNzU4NmU5MjQ0ZjE2MWMiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjE5Iiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI1MyIsInNvdXJjZXMiOls0OF19.V1HtSgh7cDD_iajq2LEbNdYwTdGSJXUAByDymPyTpmi6exdOaLzVeO-FiMcxSIgLbwpHJTOzmKWGTYi8EGAffA==/live/eds/escales/browser-HLS8/escales.m3u8
-
-#EXTINF:-1 tvg-name="TRACE Latina HD" group-title="News",TRACE Latina HD
-https://amg01131-tracetv-tracelatina-klowdtv-v10em.amagi.tv/ts-us-e2-n2/playlist/amg01131-tracetv-tracelatina-klowdtv/cb573a1865736d8d84cb3f62cef545829e7b3dcb0e6c886470af4a9765d96208d6e5af87b208b7634ce6419a34567d2c0c34db66bd6c69d7df7ac7503113106d8ae9f23b85cc755ce0a3566e35b679194ffd0805c85e2b46f4c556488934be7c4534ed0a65597bcd9e01ef290f909f0b8f7b378bb3dd7f396d390ec90c1fbcbf5ba0f8ff5e43ca78f5e5481d977e44b39f149c874da681d50d9e5ed472f3428091a1dd8615d7d59561fb05b206e039480cf13fd20eab27d4f9bb2b5fbf7026471a5494dbf99c601df68ac7c19a85a6916aed07c6c9048c6525b2039935e9584bf73d6bd5877db5bfa9da5b0342cc1eefe945d28782a9814511af6fefabfad5335f96fa017545c06c9247415ba6aeff46c3ab74e7d8fdd54d23e510e0e82ebdd8a7e1398e2d00ed04c7c2e6913e430155050c8552b78c68c9130c19c2db3e2e464448a19b1a91c8891e784f4e858950c01c08b180cbaad11a3ec620365beb20f66845548c653c43b478c6cd752ca8361a89300afe5a1e8956b3ed7fa2e988b346739ef6f36fd323afb903d9f3428e683f520dfab20f57574370d5a137596437930bb49d9aa1440806ede5c4b195006f496a412063e186c843dbb6b24e4c46fe02735f236a50fc62f166d00745055cac3fc3bc0571ff6b0225f4a832581a21d6e782c1bf94ad60b06cd8dbf22925590f3a5d52a7bff678d0ecf68f61c5f26f53b26a9123cef13fad/69/1280x720_2885766/index.m3u8
 
 
 # ===== UK =====
 
 #EXTINF:-1 tvg-name="BBC News" group-title="News",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv13/b=2812032/main.m3u8
+
+#EXTINF:-1 tvg-name="BBC One London" group-title="News",BBC One London
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647660.ts
 
 #EXTINF:-1 tvg-name="BBC News Asia Pacific" group-title="News",BBC News Asia Pacific"
 https://cdn4.skygo.mn/live/disk1/BBC_News/HLSv3-FTA/BBC_News.m3u8
@@ -168,28 +177,84 @@ https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEar
 https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg5MDk1Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9iYmMyL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjliOWM5YzQ3ZjU5N2M1YTAiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjIyIiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI0MSIsInNvdXJjZXMiOls4NF19.D7sG_Qw6oQA9nmOzgqFoLVo8MXnOHcJ67E3za_P_ZHX7lGA0Y8FvE8JZBDOBkHMIqHIDNvetXDt64AeWEqP1Iw==/live/eds/bbc2/browser-HLS8/bbc2.m3u8
 
 #EXTINF:-1 tvg-name="BBC Three HD" group-title="News",BBC Three HD
-https://streamer.nexyl.uk/39290a19-b8dd-43ea-b8dc-081c37790f24.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647645.ts
 
 #EXTINF:-1 tvg-name="BBC Four HD" group-title="News",BBC Four HD
 https://streamer.nexyl.uk/48559ccd-6400-457d-8acc-06b9e24c2ed8.m3u8
 
 #EXTINF:-1 tvg-name="Channel 4" group-title="News",Channel 4
-https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMyMjY5Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9jaGFubmVsNC9icm93c2VyLUhMUzgvIiwic2Vzc2lvbl9jZG5faWQiOiJmZGY5YzBjNWEzNTgwYzYyIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xMC4wLjIyOS4xOCIsInNlc3Npb25fdGltZW91dCI6MCwiYXVkIjoiNDEiLCJzb3VyY2VzIjpbMTAwXX0=.gt1mWqAvnxFsAHjtVd4f_UL3TOYVoeW246VP3ZM-KkWCRHB-fr5tueet2j8gIWaVfHvYxbDPjiIkiviOtllxFw==/live/eds/channel4/browser-HLS8/channel4.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647644.ts
 
 #EXTINF:-1 tvg-name="Channel 5 HD" group-title="News",Channel 5 HD
 https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMyMzU0Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9jaGFubmVsNS9icm93c2VyLUhMUzgvIiwic2Vzc2lvbl9jZG5faWQiOiI0OTkxMGFlODZhOTgxNzM3Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8xMC4wLjIyOS4xOCIsInNlc3Npb25fdGltZW91dCI6MCwiYXVkIjoiNTMiLCJzb3VyY2VzIjpbMTAwXX0=.eePfD72kru84kNujNZwUo6sj7A-NfTKAVmNc8gN07dW_5_MUR7Etz870meGjreU4QhH37mlUF6wMT5OrcrmnAQ==/live/eds/channel5/browser-HLS8/channel5.m3u8
 
+#EXTINF:-1 tvg-name="itv1 London" group-title="News",itv1 London
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647658.ts
+
 #EXTINF:-1 tvg-name="itv2" group-title="News",itv2
-https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMyNTE3Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9pdHYyL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjliNjEwNjNhZjgxYzYyNDkiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjIyIiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI0MSIsInNvdXJjZXMiOls4NF19.W9Se0dxngY16qs6zNhqvQyqg_Yma77XHf75Q6eHyn9sVnkEakVhjUExxgIhB5QTVPFb2wQUhnI6MIPJ-aZi4oQ==/live/eds/itv2/browser-HLS8/itv2.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647641.ts
 
 #EXTINF:-1 tvg-name="itv3" group-title="News",itv3
-https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMyNjMwIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9pdHYzL2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6Ijg0MTQyZDFkYWUxYjFlYjYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjIyIiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI1MyIsInNvdXJjZXMiOls4NF19.ss2lipdINhyu9XrnAIH8VAAGyfXyTuVC24pV3TGx873snY1U3Hzww8OrrmDjK2V3YHAJaF2zV7eKSLA7qtaj5g==/live/eds/itv3/browser-HLS8/itv3.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647640.ts
 
 #EXTINF:-1 tvg-name="itv4" group-title="News",itv4
-https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTMyNjYwIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9pdHY0L2Jyb3dzZXItSExTOC8iLCJzZXNzaW9uX2Nkbl9pZCI6IjZkMzk3YTUwMzI1N2JmODYiLCJzZXNzaW9uX2lkIjoiIiwiY2xpZW50X2lkIjoiIiwiZGV2aWNlX2lkIjoiIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzEwLjAuMjI5LjIyIiwic2Vzc2lvbl90aW1lb3V0IjowLCJhdWQiOiI0MSIsInNvdXJjZXMiOls4NF19.V4bBtQWA9OQYvJG8iAKZu6CKr8s-ydvd-irJxULAPM_LAfxp90-dseddSg3YXc2PAVfUuI65cE7hE5i-SB_SdA==/live/eds/itv4/browser-HLS8/itv4.m3u8
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647639.ts
+
+#EXTINF:-1 tvg-name="4K: TV24" group-title="News",4K: TV24
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/26399.ts
+
+#EXTINF:-1 tvg-name="E4" group-title="News",E4
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647637.ts
+
+#EXTINF:-1 tvg-name="More4" group-title="News",More4
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647636.ts
+
+#EXTINF:-1 tvg-name="5STAR" group-title="News",5STAR
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647635.ts
+
+#EXTINF:-1 tvg-name="5 USA" group-title="News",5 USA
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647634.ts
+
+#EXTINF:-1 tvg-name="Mystery" group-title="News",Mystery
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647620.ts
+
+#EXTINF:-1 tvg-name="National Geographic Wild" group-title="News",National Geographic Wild
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647618.ts
+
+#EXTINF:-1 tvg-name="BBC Scotland" group-title="News",BBC Scotland
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647595.ts
+
+#EXTINF:-1 tvg-name="BBC Alba" group-title="News",BBC Alba
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/647594.ts
 
 #EXTINF:-1 tvg-name="BBC Two HD" group-title="News",BBC Two HD
 https://cdn4.skygo.mn/live/disk1/BBC_earth/HLSv3-FTA/BBC_earth.m3u8
+
+#EXTINF:-1 tvg-name="Sky One" group-title="News",Sky One
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647655.ts
+
+#EXTINF:-1 tvg-name="Sky Nature" group-title="News",Sky Nature
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647648.ts
+
+#EXTINF:-1 tvg-name="Sky History" group-title="News",Sky History
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647646.ts
+
+#EXTINF:-1 tvg-name="Epic Worlds" group-title="News",Epic Worlds
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/647580.ts
+
+#EXTINF:-1 tvg-name="TRT World" group-title="News",TRT World
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/443394.ts
+
+#EXTINF:-1 tvg-name="Talk TV" group-title="News",Talk TV
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYel0_/443398.ts
+
+#EXTINF:-1 tvg-name="GB News" group-title="News",GB News
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/443399.ts
+
+#EXTINF:-1 tvg-name="4K: 3+" group-title="News",4K: 3+
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/26407.ts
+
+
 
 #EXTINF:-1 tvg-name="FIFA+ HD" group-title="News",FIFA+
 https://d2w9q46ikgrcwx.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/d0e8efb8-6648-433f-beab-4dbdfdf3dd90/1.m3u8
