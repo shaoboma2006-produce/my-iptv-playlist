@@ -21,7 +21,7 @@ http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535468.ts
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
 
 #EXTINF:-1 tvg-name="BFM Business" group-title="News",BFM Business
-https://vlt3-cdn-edge-live03.pfd.sfr.net/bfm-ncdn-live-pal1.pfd.sfr.net/sid=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3Njk5MjMyMjYsImlzcyI6Im1pdDEtY2RuLXNyMDAiLCJpYXQiOjE3Njk4ODAwMjYsImp0aSI6IjAwZ2Y5YTBxYjRpZDhsbDJvNTdnIiwic3ViIjoiQkZNX0JVU0lORVNTIiwiaXAiOiI2Ni4xODMuMTA0LjQ1In0.SpmxiYAb2pNVDOuJXO2OjBuhmKk4X5lGh5QGyjFGxbA/shls/LIVE$BFM_BUSINESS/index.m3u8?start=LIVE&end=END
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8
 
 #EXTINF:-1 tvg-name="BFM Alsace" group-title="News",BFM Alsace
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8
@@ -35,7 +35,7 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8
 #EXTINF:-1 tvg-name="BFM Grand Lille" group-title="News",BFM Grand Lille
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8
 
-#EXTINF:-1 tvg-name="BFM Grand Reportage" group-title="News",BFM Grand Reportage
+#EXTINF:-1 tvg-name="BFM Grands Reportages" group-title="News",BFM Grands Reportages
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8
 
 #EXTINF:-1 tvg-name="BFM Normandie" group-title="News",BFM Normandie
