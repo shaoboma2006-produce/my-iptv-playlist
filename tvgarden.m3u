@@ -74,6 +74,9 @@ http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535446.ts
 #EXTINF:-1 tvg-name="France 5 HD" group-title="News",France 5 HD
 http:|/944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYeIO_/535445.ts
 
+#EXTINF:-1 tvg-name="TV5 Chef" group-title="News",TV5 Chef
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch_1080.m3u8
+
 #EXTINF:-1 tvg-name="CNews" group-title="News",CNews
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535452.ts
 
@@ -81,7 +84,7 @@ http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535452.ts
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde Asie" group-title="News",TV5 Monde Asie
-https://freem3u.xyz/api/live/play.m3u8
+https://freem3u.xyz/api/live/play.m3u8?vid=9852
 
 #EXTINF:-1 tvg-name="TV5 Monde HD" group-title="News",TV5 Monde HD
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535425.ts
