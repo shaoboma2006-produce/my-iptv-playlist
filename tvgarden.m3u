@@ -47,6 +47,9 @@ https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8
 #EXTINF:-1 tvg-name="BFM Marseille" group-title="News",BFM Lyon
 https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 
+#EXTINF:-1 tvg-name="Europe 1" group-title="News",Europe 1
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
+
 #EXTINF:-1 tvg-name="RMC Découverte" group-title="News",RMC Découverte
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535434.ts
 
@@ -78,10 +81,13 @@ http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535452.ts
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde Asie" group-title="News",TV5 Monde Asie
-https://liveh12.vtvprime.vn/hls/TV5/03.m3u8
+https://freem3u.xyz/api/live/play.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde HD" group-title="News",TV5 Monde HD
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535425.ts
+
+#EXTINF:-1 tvg-name="TV5 Monde HD" group-title="News",TV5 Monde HD
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/tv5_monde_fbs/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="France 24 HD" group-title="News",France 24 HD
 https://a-cdn.klowdtv.com/live2/france24_720p/chunks.m3u8
