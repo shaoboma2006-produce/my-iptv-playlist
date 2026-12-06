@@ -26,6 +26,24 @@ https://vlt3-cdn-edge-live03.pfd.sfr.net/bfm-ncdn-live-pal1.pfd.sfr.net/sid=eyJh
 #EXTINF:-1 tvg-name="BFM Alsace" group-title="News",BFM Alsace
 https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_ALSACE/index.m3u8
 
+#EXTINF:-1 tvg-name="BFM Nice" group-title="News",BFM Nice
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8
+
+#EXTINF:-1 tvg-name="BFM Haute Provence" group-title="News",BFM Haute Provence
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_DICI_HAUTEPROVENCE/index.m3u8
+
+#EXTINF:-1 tvg-name="BFM Grand Lille" group-title="News",BFM Grand Lille
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFMGRANDLILLE/index.m3u8
+
+#EXTINF:-1 tvg-name="BFM Grand Reportage" group-title="News",BFM Grand Reportage
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8
+
+#EXTINF:-1 tvg-name="BFM Normandie" group-title="News",BFM Normandie
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NORMANDIE/index.m3u8
+
+#EXTINF:-1 tvg-name="BFM Var" group-title="News",BFM Var
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8
+
 #EXTINF:-1 tvg-name="BFM Marseille" group-title="News",BFM Lyon
 https://live-cdn-bfmtvlyo-euw1.bfmtv.bct.nextradiotv.com/master.m3u8
 
@@ -44,6 +62,9 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist
 #EXTINF:-1 tvg-name="France 3 HD" group-title="News",France 3 HD
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535447.ts
 
+#EXTINF:-1 tvg-name="France 3 National" group-title="News",France 3 National
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-name="France 4 HD" group-title="News",France 4 HD
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535446.ts
 
@@ -52,6 +73,9 @@ http:|/944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYeIO_/535445.ts
 
 #EXTINF:-1 tvg-name="CNews" group-title="News",CNews
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535452.ts
+
+#EXTINF:-1 tvg-name="CNews HD" group-title="News",CNews HD
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cnews/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde Asie" group-title="News",TV5 Monde Asie
 https://liveh12.vtvprime.vn/hls/TV5/03.m3u8
