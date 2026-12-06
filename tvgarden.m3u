@@ -9,7 +9,7 @@ https://tf1-hls-live-ssl.tf1.fr/tf1/1/hls/live_2328.m3u8
 https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5OTY2MzM3Iiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9oZDEvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiYmJhZjg4MTNmMWJjZDI4YiIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTgiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjQxIiwic291cmNlcyI6WzEwMF19.sdddktDy8GEuJz9aSvglnT0WrbV0LM_KQFbjXYPWlNzLTNH7kSN_KknRB_CBM7OZmSOPHqWe6lQGu6kh4nKGtA==/live/eds/hd1/browser-HLS8/hd1.m3u8
 
 #EXTINF:-1 tvg-name="BFMTV" group-title="News",BFMTV
-URL: http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535468.ts
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535468.ts
 
 #EXTINF:-1 tvg-name="BFM2" group-title="News",BFM2
 https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
@@ -30,7 +30,7 @@ https://cachehsi1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiO
 http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535447.ts
 
 #EXTINF:-1 tvg-name="France 4 HD" group-title="News",France 4 HD
-URL: http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535446.ts
+http://944.silksurfer.com:80/live/nwZ7j8crfa/uckLVP3UFJYelO_/535446.ts
 
 #EXTINF:-1 tvg-name="France 5 HD" group-title="News",France 5 HD
 https://cache1a.netplus.ch/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzY5ODg0OTAxIiwic2lwIjoiIiwicGF0aCI6Ii9saXZlL2Vkcy9mcmFuY2U1aGQvYnJvd3Nlci1ITFM4LyIsInNlc3Npb25fY2RuX2lkIjoiOTJkNGJmOTA0N2Q0MDFjYyIsInNlc3Npb25faWQiOiIiLCJjbGllbnRfaWQiOiIiLCJkZXZpY2VfaWQiOiIiLCJtYXhfc2Vzc2lvbnMiOjAsInNlc3Npb25fZHVyYXRpb24iOjAsInVybCI6Imh0dHBzOi8vMTAuMC4yMjkuMTkiLCJzZXNzaW9uX3RpbWVvdXQiOjAsImF1ZCI6IjUzIiwic291cmNlcyI6WzQ4XX0=.I-v5nqH1l2tt49ROKvBdu8hoACL1_IOXJWTfsShrZ768bzmha9XAAIEaY1fMEkoMsbzZE5h83VE3kDsOTj9sRw==/live/eds/france5hd/browser-HLS8/france5hd.m3u8
